@@ -1,0 +1,14 @@
+[project]
+name = "https://github.com/m2408b-commits/ComfyUI-BART.git"
+description = "Custom utility, live monitoring, and studio video preview nodes for ComfyUI (Nodes 2.0 ready)."
+version = "1.4.0"
+license = { text = "MIT" }
+dependencies = ["psutil", "nvidia-ml-py"]
+
+[project.urls]
+Repository = "https://github.com/m2408b-commits/ComfyUI-BART.git"
+
+[tool.comfy]
+PublisherId = "bart"
+DisplayName = "ComfyUI-BART"
+Icon = "https://raw.githubusercontent.com/https://github.com/m2408b-commits/ComfyUI-BART.git/ComfyUI-BART/main/assets/bart_logo.svg"
