@@ -9,6 +9,6 @@ dependencies = ["psutil", "nvidia-ml-py", "imageio-ffmpeg", "opencv-python", "sc
 Repository = "https://github.com/YOUR_USERNAME/ComfyUI-BART"
 
 [tool.comfy]
-PublisherId = "bart"
+PublisherId = "bartcinema"
 DisplayName = "ComfyUI-BART"
 Icon = ""
