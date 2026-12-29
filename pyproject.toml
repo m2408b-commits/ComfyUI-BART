@@ -1,12 +1,12 @@
 [project]
-name = "comfyui-bart"
+name = "comfyui-bart-cinema"
 description = "ComfyUI-BART: Unified MiniMax H3 Cinema Studio, Multi-Engine Image Studio (Krea / H3 / MOSS), Live Preview, Upscale, Color Anchor, Render Guard & Minimap."
 version = "5.50.0"
 license = { text = "MIT" }
 dependencies = ["psutil", "nvidia-ml-py", "imageio-ffmpeg", "opencv-python", "scipy"]
 
 [project.urls]
-Repository = "https://github.com/YOUR_USERNAME/ComfyUI-BART"
+Repository = "https://github.com/m2408b-commits/ComfyUI-BART"
 
 [tool.comfy]
 PublisherId = "bartcinema"
