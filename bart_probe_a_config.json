@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "clip_index": 1,
+  "max_calls": 32,
+  "sample_every": 1,
+  "max_samples": 2048,
+  "clip_count": 1
+}

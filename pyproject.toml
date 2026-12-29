@@ -1,14 +1,14 @@
 [project]
-name = "https://github.com/m2408b-commits/ComfyUI-BART.git"
-description = "Custom utility, live monitoring, and studio video preview nodes for ComfyUI (Nodes 2.0 ready)."
-version = "1.4.0"
+name = "comfyui-bart"
+description = "ComfyUI-BART: Unified MiniMax H3 Cinema Studio, Multi-Engine Image Studio (Krea / H3 / MOSS), Live Preview, Upscale, Color Anchor, Render Guard & Minimap."
+version = "5.50.0"
 license = { text = "MIT" }
-dependencies = ["psutil", "nvidia-ml-py"]
+dependencies = ["psutil", "nvidia-ml-py", "imageio-ffmpeg", "opencv-python", "scipy"]
 
 [project.urls]
-Repository = "https://github.com/m2408b-commits/ComfyUI-BART.git"
+Repository = "https://github.com/YOUR_USERNAME/ComfyUI-BART"
 
 [tool.comfy]
 PublisherId = "bart"
 DisplayName = "ComfyUI-BART"
-Icon = "https://raw.githubusercontent.com/https://github.com/m2408b-commits/ComfyUI-BART.git/ComfyUI-BART/main/assets/bart_logo.svg"
+Icon = ""

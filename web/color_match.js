@@ -1,0 +1,30 @@
+import {installLanguage} from './language.js';
+import {app} from '../../scripts/app.js';
+import {api} from '../../scripts/api.js';
+import {createBartFooter} from './bart_brand.js';
+const title='Adaptive Video Color Match 𝘽𝘼𝙍𝙏';
+app.registerExtension({name:'BART.AdaptiveVideoColorMatch',async beforeRegisterNodeDef(nodeType,nodeData){
+ if(nodeData.name!=='BartAdaptiveVideoColorMatch') return;
+ const old=nodeType.prototype.onNodeCreated;
+ nodeType.prototype.onNodeCreated=function(){
+  old?.apply(this,arguments); this.title=title; this.color='#1b1f2a'; this.bgcolor='#12151e';
+  const panel=document.createElement('div'); panel.style.cssText='padding:8px;box-sizing:border-box;font:12px Segoe UI,sans-serif;color:#cbd5e1;background:#12151e;border:1px solid #252b3b;border-radius:6px;';
+  const heading=document.createElement('div'); heading.textContent='COLOR ENGINE • LIVE'; heading.style.cssText='color:#38bdf8;font-weight:700;margin-bottom:6px'; panel.append(heading);
+  const status=document.createElement('div');status.textContent='Čeká na generování';panel.append(status);
+  const track=document.createElement('div');track.style.cssText='height:9px;background:#272d3b;border-radius:4px;margin:8px 0;overflow:hidden';
+  const bar=document.createElement('div');bar.style.cssText='height:100%;width:0%;background:linear-gradient(90deg,#38bdf8,#818cf8)';track.append(bar);panel.append(track);
+  const detail=document.createElement('div');detail.textContent='Ochrana scény: — | střihy: —';panel.append(detail);panel.append(createBartFooter());
+  const widget=this.addDOMWidget('bart_color_live','div',(installLanguage(this,panel),panel),{serialize:false,hideOnZoom:false}); widget.computeSize=()=>[350,115];
+  this.setSize([Math.max(385,this.size[0]),Math.max(470,this.computeSize()[1]+10)]);
+  const listener=({detail:d})=>{if(String(d.node)!==String(this.id)) return;
+   const n=Math.max(1,d.total);const pct=d.phase==='analysis'?50*d.done/n:d.phase==='grade'?50+50*d.done/n:d.phase==='start'?0:100;
+   bar.style.width=`${Math.max(0,Math.min(100,pct))}%`;
+   status.textContent=`${d.message} • ${d.done}/${d.total}`;
+   status.style.color=d.phase==='fallback'?'#fbbf24':d.phase==='done'?'#4ade80':'#cbd5e1';
+   detail.textContent=['grade','done'].includes(d.phase)?`Silně chráněné snímky: ${Math.round(100*d.protected)} % | odhad střihů: ${d.cuts}`:'Ochrana scény: — | střihy: —';
+  };
+  api.addEventListener('bart.color_match.progress',listener);
+  const remove=this.onRemoved;this.onRemoved=function(){api.removeEventListener('bart.color_match.progress',listener);return remove?.apply(this,arguments);};
+ };
+ const cfg=nodeType.prototype.onConfigure;nodeType.prototype.onConfigure=function(){cfg?.apply(this,arguments);this.title=title;this.color='#1b1f2a';this.bgcolor='#12151e';};
+}});

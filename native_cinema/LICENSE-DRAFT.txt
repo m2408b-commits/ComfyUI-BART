@@ -1,0 +1,8 @@
+BART Software License 1.0 — WORKING DRAFT / NOT A FINAL LICENSE
+Proposed terms, subject to approval by the verified rights holder and legal review:
+1. Free personal noncommercial use of the independently authored Native Core.
+2. Redistribution, commercial use and resale require prior written permission from the rights holder.
+3. Retain copyright and attribution notices; no misleading claims of authorship.
+4. Third-party components remain governed by their respective licenses.
+5. Proposed provision: software supplied as-is, to the extent permitted by applicable law.
+Rights holder and final grant have not yet been established. This draft does not grant rights or replace existing licenses.

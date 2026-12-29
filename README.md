@@ -1,20 +1,27 @@
-# ComfyUI-BART (𝘽𝘼𝙍𝙏)
+# BART CINEMA UI TYPOGRAPHY V13
 
-![BART Logo](assets/bart_logo.svg)
+BART CINEMA • UI TYPOGRAPHY V13 | 11.12.2026
 
-Sada vlastních uzlů pro ComfyUI navržená pro moderní rozhraní (**Nodes 2.0** i klasické plátno).
+VÝCHOZÍ VERZE: FUNKČNÍ BART CINEMA UI FRAME V12
 
-## Obsažené uzly
+Změna V13 je pouze typografická:
+- Předloha: velký nápis Czech Prompt Studio v původním Prompt Studio V3,
+  font Inter/Segoe UI/sans-serif, 25 px, váha 850, barva #dce4ff.
+- Všechna BART studia mimo H3 Director mají jeden jednotný velký název
+  vlevo v barevné 62px hlavičce. Nadpis je ve stylu běžných názvů, ne CAPS.
+- V Prompt Studio byla odstraněna duplicita: malý nadpis vlevo a
+  původní velký vpravo. Velký původní text je nyní vlevo.
+- Při úzké šířce se dvouřádkový název zalomí, aniž by se změnila
+  jeho 25px velikost. Dlouhé názvy mohou být při velmi úzké kostce oříznuty.
+- H3 Director Console, CZ/English, horní BART podpis a verze zachovány.
+- Nemění se pevná patička, posuvný prostřední panel ani dynamické rozměry
+  DOM widgetů V12. Nedotčené jsou Python, propojovací kabely a JSON scénář.
 
-### Monitor (`𝘽𝘼𝙍𝙏/Monitor`)
-- **GPU & VRAM Monitor 𝘽𝘼𝙍𝙏** – Živý segmentový měřák využití VRAM (GB + %), teploty GPU, výkonu jádra GPU (%) a tlačítko pro okamžité vyčištění VRAM na jedno kliknutí.
-- **RAM Monitor 𝘽𝘼𝙍𝙏** – Živý segmentový měřák využití i zbývající volné operační paměti RAM (GB + %) a tlačítko pro okamžité vyčištění RAM na jedno kliknutí.
-- **Komplet Systém Monitor 𝘽𝘼𝙍𝙏** – Jedna přehledná kostka pro CPU (vytížení %, frekvence GHz, teplota °C), RAM (využité i zbývající GB a %), GPU & VRAM (využití, výkon %, teplota °C), zvolený disk (výchozí `C:`, využité/volné/celkové GB a %) a tlačítka pro vyčištění VRAM, RAM i obojího najednou.
+INSTALACE:
+1. Ukončit ComfyUI. Zálohovat starou složku ComfyUI-BART mimo custom_nodes.
+2. Rozbalit jedinou složku ComfyUI-BART z ZIPu do custom_nodes.
+3. Nenechat vedle sebe žádné staré kopie se stejnou sadou BART uzlů.
+4. Restartovat ComfyUI a v prohlížeči Ctrl+Shift+R; zobrazí se
+   'BART UI CORE V13 NAČTEN'. Testovat zpočátku v Nodes 1.0.
 
-### Preview (`𝘽𝘼𝙍𝙏/Preview`)
-- **Live Video Preview 𝘽𝘼𝙍𝙏** – Studiový živý náhled videa s podporou `taeh3.safetensors`, volitelným vstupem `vae` (LTX TAEHV i plný VAE decode) a volitelným `audio_vae` (živý zvuk u audio+video modelů jako MiniMax H3). Obsahuje skryté nastavení pod tlačítkem `⚙`, ovládání přehrávání a živý výpočet procent a odhadovaného času dokončení (ETA).
-
-## Instalace
-
-1. Rozbalte složku `ComfyUI-BART` do `ComfyUI/custom_nodes/`.
-2. Restartujte ComfyUI a v prohlížeči stiskněte `Ctrl + F5`.
+POZN.: Testy probíhají v izolovaném Chromium, ne na lokální instalaci ComfyUI.

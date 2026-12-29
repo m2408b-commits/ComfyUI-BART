@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "max_reference_frames": 22,
+  "detach_mode": "auto",
+  "detach_sigma_threshold": 0.955,
+  "detach_min_percent": 0.3,
+  "detach_max_percent": 0.5
+}

@@ -1,2 +1,5 @@
 psutil
 nvidia-ml-py
+imageio-ffmpeg
+opencv-python
+scipy

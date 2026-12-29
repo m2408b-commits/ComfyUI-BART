@@ -1,0 +1,1535 @@
+{
+  "id": "72dbf46e-9484-4485-9749-e9baf5b649f6",
+  "revision": 8,
+  "last_node_id": 9675,
+  "last_link_id": 10420,
+  "nodes": [
+    {
+      "id": 9632,
+      "type": "BartKreaImageStudio",
+      "pos": [
+        3.2635227248842504,
+        0
+      ],
+      "size": [
+        802.1455871348679,
+        3109.6591855006186
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartKreaImageStudio",
+        "bart_ui_language": "en",
+        "bart_brand_v21": true,
+        "bart_ratio_width": 1.7777777777777777,
+        "bart_ratio_hires_width": 1.7777777777777777
+      },
+      "inputs": [
+        {
+          "label": "Settings",
+          "name": "settings",
+          "type": "STRING",
+          "widget": {
+            "name": "settings"
+          },
+          "link": null
+        },
+        {
+          "label": "picture_2",
+          "name": "picture_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "picture_3",
+          "name": "picture_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "picture_4",
+          "name": "picture_4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Picture 1",
+          "name": "Picture 1",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            10402
+          ]
+        }
+      ],
+      "title": "BART Image Studio 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        "{\"engine\": \"moss\", \"engine_profiles\": {\"krea\": {\"unet\": \"IntoRealismKrea2V6_int8_convrot.safetensors\", \"dtype\": \"default\", \"clip\": \"qwen3vl_4b_fp8_scaled.safetensors\", \"clip_type\": \"krea2\", \"vae\": \"qwenImageVAE.safetensors\", \"width\": 1920, \"height\": 1080, \"seed\": 1118244216992353, \"seed_mode\": \"randomize\", \"sampler\": \"euler\", \"scheduler\": \"simple\", \"steps\": 8, \"cfg\": 1, \"denoise\": 0.75, \"loras\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}], \"upscaler_enabled\": false, \"upscaler_method\": \"lanczos\", \"upscaler_scale\": 2, \"hires\": false, \"upscale\": \"4xUltrasharp_4xUltrasharpV10.pt\", \"hires_width\": 3840, \"hires_height\": 2160, \"hires_seed\": 4182013535768455, \"hires_seed_mode\": \"randomize\", \"hires_sampler\": \"euler\", \"hires_scheduler\": \"simple\", \"hires_steps\": 4, \"hires_denoise\": 0.25}, \"minimax\": {\"unet\": \"Perfection_H3I_1.0_INT8_CONVROT.safetensors\", \"dtype\": \"default\", \"clip\": \"qwen3vl_32b_minimax_h3_int8_convrot.safetensors\", \"clip_type\": \"minimax\", \"vae\": \"minimax_h3_image_vae_fp16.safetensors\", \"width\": 3840, \"height\": 2160, \"seed\": 8412015027956684, \"seed_mode\": \"randomize\", \"sampler\": \"euler\", \"scheduler\": \"simple\", \"steps\": 8, \"cfg\": 1, \"denoise\": 1, \"loras\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}], \"upscaler_enabled\": false, \"upscaler_method\": \"lanczos\", \"upscaler_scale\": 2, \"hires\": false, \"upscale\": \"4x-UltraMix_Balanced.pth\", \"hires_width\": 1920, \"hires_height\": 1080, \"hires_seed\": 56744376192455, \"hires_seed_mode\": \"fixed\", \"hires_sampler\": \"res_multistep\", \"hires_scheduler\": \"beta\", \"hires_steps\": 3, \"hires_denoise\": 0.25}}, \"file\": \"\", \"image_to_image\": false, \"reference_files\": [], \"reference_origin\": \"\", \"prompt\": \"\", \"translate\": false, \"unet\": \"gonzaLomoMoss_v20_flex_int8_convrot.safetensors\", \"dtype\": \"default\", \"clip\": \"Qwen3.5_9B_Heretic2.1_BF16.safetensors\", \"clip_type\": \"moss_image\", \"vae\": \"FLUX2_HDR_FP8.safetensors\", \"width\": 2200, \"height\": 1240, \"seed\": 667587980005337, \"seed_mode\": \"fixed\", \"sampler\": \"er_sde\", \"scheduler\": \"simple\", \"steps\": 25, \"cfg\": 2.5, \"denoise\": 1, \"loras\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}], \"hires\": true, \"upscale\": \"\", \"hires_width\": 3840, \"hires_height\": 2160, \"hires_seed\": 56744376192455, \"hires_seed_mode\": \"fixed\", \"hires_sampler\": \"er_sde\", \"hires_scheduler\": \"simple\", \"hires_steps\": 6, \"hires_denoise\": 0.3, \"cleanup\": true, \"save\": true, \"prefix\": \"BART_CINEMA/images/Picture_1\", \"upscaler_enabled\": false, \"upscaler_method\": \"lanczos\", \"upscaler_scale\": 2}",
+        ""
+      ],
+      "widgets_values_named": {
+        "settings": "{\"engine\": \"moss\", \"engine_profiles\": {\"krea\": {\"unet\": \"IntoRealismKrea2V6_int8_convrot.safetensors\", \"dtype\": \"default\", \"clip\": \"qwen3vl_4b_fp8_scaled.safetensors\", \"clip_type\": \"krea2\", \"vae\": \"qwenImageVAE.safetensors\", \"width\": 1920, \"height\": 1080, \"seed\": 1118244216992353, \"seed_mode\": \"randomize\", \"sampler\": \"euler\", \"scheduler\": \"simple\", \"steps\": 8, \"cfg\": 1, \"denoise\": 0.75, \"loras\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}], \"upscaler_enabled\": false, \"upscaler_method\": \"lanczos\", \"upscaler_scale\": 2, \"hires\": false, \"upscale\": \"4xUltrasharp_4xUltrasharpV10.pt\", \"hires_width\": 3840, \"hires_height\": 2160, \"hires_seed\": 4182013535768455, \"hires_seed_mode\": \"randomize\", \"hires_sampler\": \"euler\", \"hires_scheduler\": \"simple\", \"hires_steps\": 4, \"hires_denoise\": 0.25}, \"minimax\": {\"unet\": \"Perfection_H3I_1.0_INT8_CONVROT.safetensors\", \"dtype\": \"default\", \"clip\": \"qwen3vl_32b_minimax_h3_int8_convrot.safetensors\", \"clip_type\": \"minimax\", \"vae\": \"minimax_h3_image_vae_fp16.safetensors\", \"width\": 3840, \"height\": 2160, \"seed\": 8412015027956684, \"seed_mode\": \"randomize\", \"sampler\": \"euler\", \"scheduler\": \"simple\", \"steps\": 8, \"cfg\": 1, \"denoise\": 1, \"loras\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}], \"upscaler_enabled\": false, \"upscaler_method\": \"lanczos\", \"upscaler_scale\": 2, \"hires\": false, \"upscale\": \"4x-UltraMix_Balanced.pth\", \"hires_width\": 1920, \"hires_height\": 1080, \"hires_seed\": 56744376192455, \"hires_seed_mode\": \"fixed\", \"hires_sampler\": \"res_multistep\", \"hires_scheduler\": \"beta\", \"hires_steps\": 3, \"hires_denoise\": 0.25}}, \"file\": \"\", \"image_to_image\": false, \"reference_files\": [], \"reference_origin\": \"\", \"prompt\": \"\", \"translate\": false, \"unet\": \"gonzaLomoMoss_v20_flex_int8_convrot.safetensors\", \"dtype\": \"default\", \"clip\": \"Qwen3.5_9B_Heretic2.1_BF16.safetensors\", \"clip_type\": \"moss_image\", \"vae\": \"FLUX2_HDR_FP8.safetensors\", \"width\": 2200, \"height\": 1240, \"seed\": 667587980005337, \"seed_mode\": \"fixed\", \"sampler\": \"er_sde\", \"scheduler\": \"simple\", \"steps\": 25, \"cfg\": 2.5, \"denoise\": 1, \"loras\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 1}], \"hires\": true, \"upscale\": \"\", \"hires_width\": 3840, \"hires_height\": 2160, \"hires_seed\": 56744376192455, \"hires_seed_mode\": \"fixed\", \"hires_sampler\": \"er_sde\", \"hires_scheduler\": \"simple\", \"hires_steps\": 6, \"hires_denoise\": 0.3, \"cleanup\": true, \"save\": true, \"prefix\": \"BART_CINEMA/images/Picture_1\", \"upscaler_enabled\": false, \"upscaler_method\": \"lanczos\", \"upscaler_scale\": 2}",
+        "bart_krea_studio_ui": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9630,
+      "type": "BartH3ReferenceStudio",
+      "pos": [
+        837.1352958031772,
+        0.006777444506834485
+      ],
+      "size": [
+        752.0348098661151,
+        3109.658874185171
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartH3ReferenceStudio",
+        "bart_ui_language": "en",
+        "bart_brand_v21": true,
+        "bartReferencePaused": {
+          "pictures": {
+            "2": false,
+            "3": false,
+            "4": false
+          },
+          "video": false,
+          "audio": false
+        },
+        "bartReferenceOff": true
+      },
+      "inputs": [
+        {
+          "label": "Settings",
+          "name": "settings",
+          "type": "STRING",
+          "widget": {
+            "name": "settings"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Picture 2",
+          "name": "Picture 2",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            10403
+          ]
+        },
+        {
+          "label": "Picture 3",
+          "name": "Picture 3",
+          "type": "IMAGE",
+          "slot_index": 1,
+          "links": [
+            10404
+          ]
+        },
+        {
+          "label": "Picture 4",
+          "name": "Picture 4",
+          "type": "IMAGE",
+          "slot_index": 2,
+          "links": [
+            10405
+          ]
+        },
+        {
+          "label": "Video 1",
+          "name": "Video 1",
+          "type": "IMAGE",
+          "slot_index": 3,
+          "links": [
+            10406
+          ]
+        },
+        {
+          "label": "Video 2",
+          "name": "Video 2",
+          "type": "IMAGE",
+          "slot_index": 4,
+          "links": [
+            10407
+          ]
+        },
+        {
+          "label": "Video 3",
+          "name": "Video 3",
+          "type": "IMAGE",
+          "slot_index": 5,
+          "links": [
+            10408
+          ]
+        },
+        {
+          "label": "Video audio 1",
+          "name": "Zvuk videa 1",
+          "type": "AUDIO",
+          "slot_index": 6,
+          "links": [
+            10409
+          ]
+        },
+        {
+          "label": "Video audio 2",
+          "name": "Zvuk videa 2",
+          "type": "AUDIO",
+          "slot_index": 7,
+          "links": [
+            10410
+          ]
+        },
+        {
+          "label": "Video audio 3",
+          "name": "Zvuk videa 3",
+          "type": "AUDIO",
+          "slot_index": 8,
+          "links": [
+            10411
+          ]
+        },
+        {
+          "label": "Audio 1",
+          "name": "Audio 1",
+          "type": "AUDIO",
+          "slot_index": 9,
+          "links": [
+            10412
+          ]
+        },
+        {
+          "label": "Audio 2",
+          "name": "Audio 2",
+          "type": "AUDIO",
+          "slot_index": 10,
+          "links": [
+            10413
+          ]
+        },
+        {
+          "label": "Audio 3",
+          "name": "Audio 3",
+          "type": "AUDIO",
+          "slot_index": 11,
+          "links": [
+            10414
+          ]
+        },
+        {
+          "label": "Reference map",
+          "name": "Mapa referencí",
+          "type": "STRING",
+          "slot_index": 12,
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "{\"targets\": {\"image\": false, \"video\": true}, \"pictures\": {\"2\": {\"enabled\": false, \"file\": \"\"}, \"3\": {\"enabled\": false, \"file\": \"\"}, \"4\": {\"enabled\": false, \"file\": \"\"}}, \"video\": {\"enabled\": false, \"selected\": 1, \"slots\": {\"1\": {\"file\": \"REF_VIDEO_1.mp4\", \"start\": 0, \"duration\": 15, \"sound\": true}, \"2\": {\"file\": \"REF_VIDEO_2.mp4\", \"start\": 0, \"duration\": 15, \"sound\": true}, \"3\": {\"file\": \"REF_VIDEO_3.mp4\", \"start\": 0, \"duration\": 15, \"sound\": true}}}, \"audio\": {\"enabled\": false, \"selected\": 1, \"slots\": {\"1\": {\"file\": \"REF_AUDIO_1.wav\", \"start\": 0, \"duration\": 15}, \"2\": {\"file\": \"REF_AUDIO_2.wav\", \"start\": 0, \"duration\": 15}, \"3\": {\"file\": \"REF_AUDIO_3.wav\", \"start\": 0, \"duration\": 15}}}}",
+        ""
+      ],
+      "widgets_values_named": {
+        "settings": "{\"targets\": {\"image\": false, \"video\": true}, \"pictures\": {\"2\": {\"enabled\": false, \"file\": \"\"}, \"3\": {\"enabled\": false, \"file\": \"\"}, \"4\": {\"enabled\": false, \"file\": \"\"}}, \"video\": {\"enabled\": false, \"selected\": 1, \"slots\": {\"1\": {\"file\": \"REF_VIDEO_1.mp4\", \"start\": 0, \"duration\": 15, \"sound\": true}, \"2\": {\"file\": \"REF_VIDEO_2.mp4\", \"start\": 0, \"duration\": 15, \"sound\": true}, \"3\": {\"file\": \"REF_VIDEO_3.mp4\", \"start\": 0, \"duration\": 15, \"sound\": true}}}, \"audio\": {\"enabled\": false, \"selected\": 1, \"slots\": {\"1\": {\"file\": \"REF_AUDIO_1.wav\", \"start\": 0, \"duration\": 15}, \"2\": {\"file\": \"REF_AUDIO_2.wav\", \"start\": 0, \"duration\": 15}, \"3\": {\"file\": \"REF_AUDIO_3.wav\", \"start\": 0, \"duration\": 15}}}}",
+        "bart_reference_studio_ui": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9624,
+      "type": "BartNativeScriptStudioV3",
+      "pos": [
+        1620.8962916127173,
+        0
+      ],
+      "size": [
+        1224.1472262020304,
+        3109.6665547727766
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartNativeScriptStudioV3",
+        "bart_studio_fields_v022": {
+          "clip_index": 1,
+          "header_mode": "auto",
+          "subject_cz": "",
+          "start_definition": "",
+          "continuation_definition": "",
+          "custom_definition": "",
+          "scene_script": "1:\n===\n2:\n===\n3:\n===\n4:\n===\n5:\n===\n6:\n===\n7:\n===\n8:\n===\n9:\n===\n10:\n===\n11:\n===\n12:\n===\n13:\n===\n14:\n===\n15:\n===\n16:\n===\n17:\n===\n18:\n===\n19:\n===\n20:\n===\n21:\n===\n22:\n===\n23:\n===\n24:\n===\n25:\n===\n26:\n===\n27:\n===\n28:\n===\n29:\n===\n30:",
+          "dialogue_script": "1:\n===\n2:\n===\n3:\n===\n4:\n===\n5:\n===\n6:\n===\n7:\n===\n8:\n===\n9:\n===\n10:\n===\n11:\n===\n12:\n===\n13:\n===\n14:\n===\n15:\n===\n16:\n===\n17:\n===\n18:\n===\n19:\n===\n20:\n===\n21:\n===\n22:\n===\n23:\n===\n24:\n===\n25:\n===\n26:\n===\n27:\n===\n28:\n===\n29:\n===\n30:",
+          "use_actual_context": false
+        },
+        "bart_ui_language": "en",
+        "bart_brand_v21": true
+      },
+      "inputs": [
+        {
+          "label": "Clip index",
+          "name": "clip_index",
+          "type": "INT",
+          "widget": {
+            "name": "clip_index"
+          },
+          "link": null
+        },
+        {
+          "label": "header_mode",
+          "name": "header_mode",
+          "type": "COMBO",
+          "widget": {
+            "name": "header_mode"
+          },
+          "link": null
+        },
+        {
+          "label": "subject_cz",
+          "name": "subject_cz",
+          "type": "STRING",
+          "widget": {
+            "name": "subject_cz"
+          },
+          "link": null
+        },
+        {
+          "label": "start_definition",
+          "name": "start_definition",
+          "type": "STRING",
+          "widget": {
+            "name": "start_definition"
+          },
+          "link": null
+        },
+        {
+          "label": "continuation_definition",
+          "name": "continuation_definition",
+          "type": "STRING",
+          "widget": {
+            "name": "continuation_definition"
+          },
+          "link": null
+        },
+        {
+          "label": "custom_definition",
+          "name": "custom_definition",
+          "type": "STRING",
+          "widget": {
+            "name": "custom_definition"
+          },
+          "link": null
+        },
+        {
+          "label": "Scene script",
+          "name": "scene_script",
+          "type": "STRING",
+          "widget": {
+            "name": "scene_script"
+          },
+          "link": null
+        },
+        {
+          "label": "Dialogue script",
+          "name": "dialogue_script",
+          "type": "STRING",
+          "widget": {
+            "name": "dialogue_script"
+          },
+          "link": null
+        },
+        {
+          "label": "context_present",
+          "name": "context_present",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "link": null
+        },
+        {
+          "label": "context_latent",
+          "name": "context_latent",
+          "shape": 7,
+          "type": "LATENT",
+          "link": null
+        },
+        {
+          "label": "use_actual_context",
+          "name": "use_actual_context",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_actual_context"
+          },
+          "link": null
+        },
+        {
+          "label": "native_packet",
+          "name": "native_packet",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "native_packet"
+          },
+          "link": null
+        },
+        {
+          "label": "timeline_config",
+          "name": "timeline_config",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "timeline_config"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SCRIPT_PACKET",
+          "name": "SCRIPT_PACKET",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            10401
+          ]
+        }
+      ],
+      "widgets_values": [
+        1,
+        "auto",
+        "",
+        "",
+        "",
+        "",
+        "1:\n===\n2:\n===\n3:\n===\n4:\n===\n5:\n===\n6:\n===\n7:\n===\n8:\n===\n9:\n===\n10:\n===\n11:\n===\n12:\n===\n13:\n===\n14:\n===\n15:\n===\n16:\n===\n17:\n===\n18:\n===\n19:\n===\n20:\n===\n21:\n===\n22:\n===\n23:\n===\n24:\n===\n25:\n===\n26:\n===\n27:\n===\n28:\n===\n29:\n===\n30:",
+        "1:\n===\n2:\n===\n3:\n===\n4:\n===\n5:\n===\n6:\n===\n7:\n===\n8:\n===\n9:\n===\n10:\n===\n11:\n===\n12:\n===\n13:\n===\n14:\n===\n15:\n===\n16:\n===\n17:\n===\n18:\n===\n19:\n===\n20:\n===\n21:\n===\n22:\n===\n23:\n===\n24:\n===\n25:\n===\n26:\n===\n27:\n===\n28:\n===\n29:\n===\n30:",
+        false,
+        "",
+        "{}",
+        ""
+      ],
+      "widgets_values_named": {
+        "clip_index": 1,
+        "header_mode": "auto",
+        "subject_cz": "",
+        "start_definition": "",
+        "continuation_definition": "",
+        "custom_definition": "",
+        "scene_script": "1:\n===\n2:\n===\n3:\n===\n4:\n===\n5:\n===\n6:\n===\n7:\n===\n8:\n===\n9:\n===\n10:\n===\n11:\n===\n12:\n===\n13:\n===\n14:\n===\n15:\n===\n16:\n===\n17:\n===\n18:\n===\n19:\n===\n20:\n===\n21:\n===\n22:\n===\n23:\n===\n24:\n===\n25:\n===\n26:\n===\n27:\n===\n28:\n===\n29:\n===\n30:",
+        "dialogue_script": "1:\n===\n2:\n===\n3:\n===\n4:\n===\n5:\n===\n6:\n===\n7:\n===\n8:\n===\n9:\n===\n10:\n===\n11:\n===\n12:\n===\n13:\n===\n14:\n===\n15:\n===\n16:\n===\n17:\n===\n18:\n===\n19:\n===\n20:\n===\n21:\n===\n22:\n===\n23:\n===\n24:\n===\n25:\n===\n26:\n===\n27:\n===\n28:\n===\n29:\n===\n30:",
+        "use_actual_context": false,
+        "native_packet": "",
+        "timeline_config": "{}",
+        "bart_prompt_studio_ui": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9661,
+      "type": "BartNativeCinemaIntegratedV3",
+      "pos": [
+        2845.0435358652376,
+        1523.522585468172
+      ],
+      "size": [
+        2286.617846307891,
+        1586.129605206402
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartNativeCinemaIntegratedV3",
+        "bart_brand_v21": true,
+        "bart_ui_language": "en",
+        "bart_native_seed_mode": "fixed",
+        "bart_auto_next": true,
+        "bart_model_auto_profile": false,
+        "bart_clip_plans": {
+          "BART_PROJECT_01": {}
+        },
+        "bart_auto_profiles": {},
+        "bart_ratio_video": 1.6666666666666667
+      },
+      "inputs": [
+        {
+          "label": "project",
+          "name": "project",
+          "type": "STRING",
+          "widget": {
+            "name": "project"
+          },
+          "link": null
+        },
+        {
+          "label": "action",
+          "name": "action",
+          "type": "COMBO",
+          "widget": {
+            "name": "action"
+          },
+          "link": null
+        },
+        {
+          "label": "approval_token",
+          "name": "approval_token",
+          "type": "STRING",
+          "widget": {
+            "name": "approval_token"
+          },
+          "link": null
+        },
+        {
+          "label": "invalidate_from",
+          "name": "invalidate_from",
+          "type": "INT",
+          "widget": {
+            "name": "invalidate_from"
+          },
+          "link": null
+        },
+        {
+          "label": "model",
+          "name": "model",
+          "type": "STRING",
+          "widget": {
+            "name": "model"
+          },
+          "link": null
+        },
+        {
+          "label": "clip",
+          "name": "clip",
+          "type": "STRING",
+          "widget": {
+            "name": "clip"
+          },
+          "link": null
+        },
+        {
+          "label": "video_vae",
+          "name": "video_vae",
+          "type": "STRING",
+          "widget": {
+            "name": "video_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "audio_vae",
+          "name": "audio_vae",
+          "type": "STRING",
+          "widget": {
+            "name": "audio_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "width",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "label": "height",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "label": "frames",
+          "name": "frames",
+          "type": "INT",
+          "widget": {
+            "name": "frames"
+          },
+          "link": null
+        },
+        {
+          "label": "steps",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "label": "seed",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "label": "SAMPLER",
+          "name": "sampler",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler"
+          },
+          "link": null
+        },
+        {
+          "label": "scheduler",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "label": "motion",
+          "name": "motion",
+          "type": "COMBO",
+          "widget": {
+            "name": "motion"
+          },
+          "link": null
+        },
+        {
+          "label": "attempt",
+          "name": "attempt",
+          "type": "INT",
+          "widget": {
+            "name": "attempt"
+          },
+          "link": null
+        },
+        {
+          "label": "allow_renamed_model",
+          "name": "allow_renamed_model",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "allow_renamed_model"
+          },
+          "link": null
+        },
+        {
+          "label": "script_packet",
+          "name": "script_packet",
+          "shape": 7,
+          "type": "STRING",
+          "link": 10401
+        },
+        {
+          "label": "reference_image",
+          "name": "reference_image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 10402
+        },
+        {
+          "label": "picture2",
+          "name": "picture2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 10403
+        },
+        {
+          "label": "picture3",
+          "name": "picture3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 10404
+        },
+        {
+          "label": "picture4",
+          "name": "picture4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 10405
+        },
+        {
+          "label": "video1",
+          "name": "video1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 10406
+        },
+        {
+          "label": "video2",
+          "name": "video2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 10407
+        },
+        {
+          "label": "video3",
+          "name": "video3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 10408
+        },
+        {
+          "label": "video_audio1",
+          "name": "video_audio1",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 10409
+        },
+        {
+          "label": "video_audio2",
+          "name": "video_audio2",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 10410
+        },
+        {
+          "label": "video_audio3",
+          "name": "video_audio3",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 10411
+        },
+        {
+          "label": "audio1",
+          "name": "audio1",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 10412
+        },
+        {
+          "label": "audio2",
+          "name": "audio2",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 10413
+        },
+        {
+          "label": "audio3",
+          "name": "audio3",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 10414
+        },
+        {
+          "label": "preview_config",
+          "name": "preview_config",
+          "shape": 7,
+          "type": "STRING",
+          "link": 10419
+        },
+        {
+          "label": "refiner_config",
+          "name": "refiner_config",
+          "shape": 7,
+          "type": "STRING",
+          "link": 10420
+        },
+        {
+          "label": "lora_config",
+          "name": "lora_config",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "lora_config"
+          },
+          "link": null
+        },
+        {
+          "label": "optimization_config",
+          "name": "optimization_config",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "optimization_config"
+          },
+          "link": null
+        },
+        {
+          "label": "spiral_config",
+          "name": "spiral_config",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "label": "studio_engine",
+          "name": "studio_engine",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "studio_engine"
+          },
+          "link": null
+        },
+        {
+          "label": "image_input_mode",
+          "name": "image_input_mode",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "image_input_mode"
+          },
+          "link": null
+        },
+        {
+          "label": "start_frame_model",
+          "name": "start_frame_model",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "start_frame_model"
+          },
+          "link": null
+        },
+        {
+          "label": "clip_mode_explicit",
+          "name": "clip_mode_explicit",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "clip_mode_explicit"
+          },
+          "link": null
+        },
+        {
+          "label": "clip_plan_index",
+          "name": "clip_plan_index",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "clip_plan_index"
+          },
+          "link": null
+        },
+        {
+          "label": "latent_continuity_enabled",
+          "name": "latent_continuity_enabled",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "latent_continuity_enabled"
+          },
+          "link": null
+        },
+        {
+          "label": "cfg",
+          "name": "cfg",
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "label": "genesis_config",
+          "name": "genesis_config",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "VIDEO_PATH",
+          "name": "VIDEO_PATH",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            10417
+          ]
+        },
+        {
+          "label": "STATUS",
+          "name": "STATUS",
+          "type": "STRING",
+          "slot_index": 1,
+          "links": []
+        }
+      ],
+      "title": "DIRECTOR 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        "BART_PROJECT_01",
+        "GENERATE",
+        "",
+        1,
+        "10Eros_Max_raw_v1.0_ref2va_int8.safetensors",
+        "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "minimax_h3_video_vae_fp16.safetensors",
+        "minimax_h3_audio_vae_fp32.safetensors",
+        1280,
+        768,
+        56,
+        10,
+        1137663223460761,
+        "lcm",
+        "simple",
+        "VIDEO_REF",
+        0,
+        true,
+        "{\"enabled\": false, \"slots\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}]}",
+        "{\"enabled\":true,\"memory_enabled\":true,\"memory\":{\"fused_qkv\":\"auto\",\"mlp_memory\":\"auto\",\"chunk_rows\":4096,\"preserve_precision\":true,\"precision_mode\":\"Auto\",\"qkv_streaming_mode\":\"Auto\",\"embedding_memory_mode\":\"Auto\",\"kitchen_v_memory_mode\":\"Standard\"}}",
+        true,
+        "REFERENCE",
+        "minimaxH3INT8INT6INT4_fl2vaINT8Pruned.safetensors",
+        true,
+        1,
+        true,
+        1
+      ],
+      "widgets_values_named": {
+        "project": "BART_PROJECT_01",
+        "action": "GENERATE",
+        "approval_token": "",
+        "invalidate_from": 1,
+        "model": "10Eros_Max_raw_v1.0_ref2va_int8.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "video_vae": "minimax_h3_video_vae_fp16.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "width": 1280,
+        "height": 768,
+        "frames": 56,
+        "steps": 10,
+        "seed": 1137663223460761,
+        "sampler": "lcm",
+        "scheduler": "simple",
+        "motion": "VIDEO_REF",
+        "attempt": 0,
+        "allow_renamed_model": true,
+        "lora_config": "{\"enabled\": false, \"slots\": [{\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}, {\"enabled\": false, \"name\": \"\", \"model\": 1, \"clip\": 0}]}",
+        "optimization_config": "{\"enabled\":true,\"memory_enabled\":true,\"memory\":{\"fused_qkv\":\"auto\",\"mlp_memory\":\"auto\",\"chunk_rows\":4096,\"preserve_precision\":true,\"precision_mode\":\"Auto\",\"qkv_streaming_mode\":\"Auto\",\"embedding_memory_mode\":\"Auto\",\"kitchen_v_memory_mode\":\"Standard\"}}",
+        "studio_engine": true,
+        "image_input_mode": "REFERENCE",
+        "start_frame_model": "minimaxH3INT8INT6INT4_fl2vaINT8Pruned.safetensors",
+        "clip_mode_explicit": true,
+        "clip_plan_index": 1,
+        "latent_continuity_enabled": true,
+        "cfg": 1
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9633,
+      "type": "BartCinemaUpscale",
+      "pos": [
+        6872.9865,
+        0
+      ],
+      "size": [
+        638.367641041841,
+        3109.6595290231367
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartCinemaUpscale",
+        "bart_ui_language": "en",
+        "bart_brand_v21": true
+      },
+      "inputs": [
+        {
+          "label": "Settings",
+          "name": "settings",
+          "type": "STRING",
+          "widget": {
+            "name": "settings"
+          },
+          "link": null
+        },
+        {
+          "label": "video",
+          "name": "video",
+          "shape": 7,
+          "type": "VIDEO",
+          "link": null
+        },
+        {
+          "label": "video_path",
+          "name": "video_path",
+          "shape": 7,
+          "type": "STRING",
+          "link": 10417
+        }
+      ],
+      "outputs": [
+        {
+          "label": "File",
+          "name": "Soubor",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "CINEMA UPSCALE STUDIO 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        "{\"enabled\": true, \"file\": \"\", \"latent\": false, \"ai\": true, \"rife\": true, \"hdr\": true, \"model\": \"minimax_h3_ref2va_int8_convrot.safetensors\", \"vae\": \"minimax_h3_video_vae_fp16.safetensors\", \"audio_vae\": \"minimax_h3_audio_vae_fp32.safetensors\", \"latent_model\": \"minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\", \"method\": \"ic\", \"lora\": \"open_h3_regenerate_2k_r256pp_bf16.safetensors\", \"megapixels\": 1, \"denoise\": 0.8, \"sharpness\": 1, \"ai_model\": \"2xLiveActionV1_SPAN_490000.pth\", \"batch\": 1, \"resolution\": \"1080p\", \"width\": 3840, \"height\": 2160, \"rife_model\": \"rife49.pth\", \"multiplier\": 2, \"rife_batch\": 1, \"peak\": 1000, \"encoding\": \"mkv/h265\", \"quality\": 18, \"prefix\": \"BART_Long_Movie_30/upscaled/clip\", \"cleanup\": true}",
+        ""
+      ],
+      "widgets_values_named": {
+        "settings": "{\"enabled\": true, \"file\": \"\", \"latent\": false, \"ai\": true, \"rife\": true, \"hdr\": true, \"model\": \"minimax_h3_ref2va_int8_convrot.safetensors\", \"vae\": \"minimax_h3_video_vae_fp16.safetensors\", \"audio_vae\": \"minimax_h3_audio_vae_fp32.safetensors\", \"latent_model\": \"minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\", \"method\": \"ic\", \"lora\": \"open_h3_regenerate_2k_r256pp_bf16.safetensors\", \"megapixels\": 1, \"denoise\": 0.8, \"sharpness\": 1, \"ai_model\": \"2xLiveActionV1_SPAN_490000.pth\", \"batch\": 1, \"resolution\": \"1080p\", \"width\": 3840, \"height\": 2160, \"rife_model\": \"rife49.pth\", \"multiplier\": 2, \"rife_batch\": 1, \"peak\": 1000, \"encoding\": \"mkv/h265\", \"quality\": 18, \"prefix\": \"BART_Long_Movie_30/upscaled/clip\", \"cleanup\": true}",
+        "bart_upscale_studio_ui": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9634,
+      "type": "BartVideoJoin",
+      "pos": [
+        7511.3538,
+        0
+      ],
+      "size": [
+        684.000346522586,
+        3109.659529023138
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartVideoJoin",
+        "bart_ui_language": "en",
+        "bart_brand_v21": true
+      },
+      "inputs": [
+        {
+          "label": "Settings",
+          "name": "settings",
+          "type": "STRING",
+          "widget": {
+            "name": "settings"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "File",
+          "name": "Soubor",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "VIDEO JOINT STUDIO 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        "{\"files\": [], \"excluded\": [], \"mode\": \"smart\", \"format\": \"mkv\", \"name\": \"BART_Long_Movie_30_Final\", \"quality\": 18, \"execute\": false}",
+        ""
+      ],
+      "widgets_values_named": {
+        "settings": "{\"files\": [], \"excluded\": [], \"mode\": \"smart\", \"format\": \"mkv\", \"name\": \"BART_Long_Movie_30_Final\", \"quality\": 18, \"execute\": false}",
+        "bart_video_join_ui": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9664,
+      "type": "BartV31LivePreviewSettings",
+      "pos": [
+        2845.0432168899624,
+        -19.803797268497014
+      ],
+      "size": [
+        2286.6193035724173,
+        1460.239953183733
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartV31LivePreviewSettings",
+        "bart_ui_language": "en",
+        "bart_brand_v21": true
+      },
+      "inputs": [
+        {
+          "label": "max_resolution",
+          "name": "max_resolution",
+          "type": "INT",
+          "widget": {
+            "name": "max_resolution"
+          },
+          "link": null
+        },
+        {
+          "label": "jpeg_quality",
+          "name": "jpeg_quality",
+          "type": "INT",
+          "widget": {
+            "name": "jpeg_quality"
+          },
+          "link": null
+        },
+        {
+          "label": "suppress_default_preview",
+          "name": "suppress_default_preview",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "suppress_default_preview"
+          },
+          "link": null
+        },
+        {
+          "label": "preview_frames",
+          "name": "preview_frames",
+          "type": "INT",
+          "widget": {
+            "name": "preview_frames"
+          },
+          "link": null
+        },
+        {
+          "label": "preview_fps",
+          "name": "preview_fps",
+          "type": "INT",
+          "widget": {
+            "name": "preview_fps"
+          },
+          "link": null
+        },
+        {
+          "label": "tiny_vae",
+          "name": "tiny_vae",
+          "type": "COMBO",
+          "widget": {
+            "name": "tiny_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "Enabled",
+          "name": "enabled",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "enabled"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "PREVIEW_CONFIG",
+          "name": "PREVIEW_CONFIG",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            10419
+          ]
+        }
+      ],
+      "title": "LIVE VIDEO PREVIEW 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        640,
+        80,
+        false,
+        24,
+        24,
+        "taeh3.safetensors",
+        true,
+        ""
+      ],
+      "widgets_values_named": {
+        "max_resolution": 640,
+        "jpeg_quality": 80,
+        "suppress_default_preview": false,
+        "preview_frames": 24,
+        "preview_fps": 24,
+        "tiny_vae": "taeh3.safetensors",
+        "enabled": true,
+        "bart_live_preview_ui": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9665,
+      "type": "BartV31RefinerSettings",
+      "pos": [
+        6037.424549431627,
+        -2.3447910280083306e-13
+      ],
+      "size": [
+        835.5616973560604,
+        3109.6521906745747
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartV31RefinerSettings",
+        "bart_ui_language": "en",
+        "bart_brand_v21": true
+      },
+      "inputs": [
+        {
+          "label": "Settings",
+          "name": "settings",
+          "type": "STRING",
+          "widget": {
+            "name": "settings"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "REFINER_CONFIG",
+          "name": "REFINER_CONFIG",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            10420
+          ]
+        }
+      ],
+      "title": "QUALITY STUDIO 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        "{\"enabled\":false,\"model\":\"sam3.1_multiplex_fp16.safetensors\",\"text\":\"main subject\",\"threshold\":0.5,\"iterations\":2,\"expand\":5,\"blur\":5,\"steps\":4,\"denoise\":0.25,\"refiner_model\":\"\",\"sampler\":\"res_multistep\",\"scheduler\":\"simple\",\"invert\":false,\"frame\":0,\"latent_mask_enabled\":true,\"sam_enabled\":false,\"mask_source\":\"none\",\"latent_mode\":\"temporal\",\"latent_strength\":0.12,\"latent_threshold\":2,\"l05_live\":true,\"microlaser_r22\":true,\"detail_stabilization\":true}",
+        ""
+      ],
+      "widgets_values_named": {
+        "settings": "{\"enabled\":false,\"model\":\"sam3.1_multiplex_fp16.safetensors\",\"text\":\"main subject\",\"threshold\":0.5,\"iterations\":2,\"expand\":5,\"blur\":5,\"steps\":4,\"denoise\":0.25,\"refiner_model\":\"\",\"sampler\":\"res_multistep\",\"scheduler\":\"simple\",\"invert\":false,\"frame\":0,\"latent_mask_enabled\":true,\"sam_enabled\":false,\"mask_source\":\"none\",\"latent_mode\":\"temporal\",\"latent_strength\":0.12,\"latent_threshold\":2,\"l05_live\":true,\"microlaser_r22\":true,\"detail_stabilization\":true}",
+        "bart_refiner_v31_ui": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9666,
+      "type": "BartV31EnhancementsPanel",
+      "pos": [
+        5131.661400223617,
+        0.006825057741430385
+      ],
+      "size": [
+        905.7652165677965,
+        3109.652533121566
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartV31EnhancementsPanel",
+        "bart_brand_v21": true,
+        "bart_ui_language": "en",
+        "bart_control_studio": true,
+        "bart_control_disk": "C:"
+      },
+      "inputs": [],
+      "outputs": [],
+      "title": "CINEMA CONTROL STUDIO 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "bart_v31_enhancements": ""
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9671,
+      "type": "BartCharacterMemoryGallery",
+      "pos": [
+        8195.3538,
+        0
+      ],
+      "size": [
+        1079.9762565156361,
+        3109.6665547727766
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 7,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BartCharacterMemoryGallery",
+        "bart_ui_language": "en",
+        "bart_brand_v21": true
+      },
+      "inputs": [
+        {
+          "label": "project",
+          "name": "project",
+          "type": "STRING",
+          "widget": {
+            "name": "project"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "CHARACTER MEMORY 𝘽𝘼𝙍𝙏",
+      "widgets_values": [
+        "BART_PROJECT_01"
+      ],
+      "widgets_values_named": {
+        "project": "BART_PROJECT_01"
+      },
+      "color": "#1b1f2a",
+      "bgcolor": "#12151e"
+    },
+    {
+      "id": 9674,
+      "type": "MarkdownNote",
+      "pos": [
+        0,
+        -1380
+      ],
+      "size": [
+        2520,
+        1280
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 8,
+      "mode": 0,
+      "properties": {},
+      "inputs": [],
+      "outputs": [],
+      "title": "📁 STRUKTURA SLOŽEK & ODKAZY KE STAŽENÍ / FOLDER STRUCTURE & DOWNLOADS",
+      "widgets_values": [
+        "# 📁 STRUKTURA SLOŽEK & POMOCNÉ SOUBORY KE STAŽENÍ (CZ)\n# 📁 FOLDER STRUCTURE & AUXILIARY DOWNLOADS (EN)\n\n> **Poznámka / Note:** Níže jsou všechny pomocné soubory (VAE, Text Enkodéry, TAEH3 pro živý náhled, Upscalery, RIFE, SAM) **mimo hlavních difuzních modelů** (`diffusion_models`). Kliknutím na odkaz soubor rovnou stáhneš.\n\n---\n\n## 🗂️ Kam soubory uložit / Where to place files\n\n```text\nStability Matrix:  Data/Models/                  (nebo / or  ComfyUI/models/)\n├── diffusion_models/                            ← Hlavní video & image modely (MiniMax H3, Krea 2, MOSS)\n├── text_encoders/                               ← Textové enkodéry (CLIP / Qwen)\n│   ├── qwen3vl_32b_minimax_h3_int8_convrot.safetensors   (MiniMax H3 Video & Image)\n│   ├── qwen3vl_4b_fp8_scaled.safetensors                 (Krea 2 Image)\n│   └── qwen3.5_9b_w4a8_gptq.safetensors                  (MOSS Image)\n├── vae/                                         ← Video, Audio & Image VAE\n│   ├── minimax_h3_video_vae_fp16.safetensors             (MiniMax H3 Video VAE)\n│   ├── minimax_h3_audio_vae_fp32.safetensors             (MiniMax H3 Audio VAE)\n│   ├── minimax_h3_image_vae_fp16.safetensors             (MiniMax H3 Image VAE)\n│   ├── qwenImageVAE.safetensors                          (Krea 2 Image VAE)\n│   └── flux2-vae_small.safetensors                       (MOSS / FLUX.2 Image VAE)\n├── vae_approx/                                  ← Rychlý náhled během generování (Live Video Preview)\n│   └── taeh3.safetensors                                 (Tiny AutoEncoder pro MiniMax H3)\n├── latent_upscale_models/                       ← Latentní 3D upscaler (volitelné)\n│   └── minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n├── upscale_models/                              ← AI Upscalery (Image Studio + Cinema Upscale)\n│   ├── 2xLiveActionV1_SPAN_490000.pth\n│   ├── 4xUltrasharp_4xUltrasharpV10.pt\n│   └── 4x-UltraMix_Balanced.pth\n├── rife/                                        ← Plynulost 48/60 FPS (Cinema Upscale Studio)\n│   └── rife49.pth\n└── sams/                                        ← Segmentace objektů (Quality Studio — volitelné)\n    └── sam3.1_multiplex_fp16.safetensors\n```\n\n---\n\n## ⬇️ Přímé odkazy ke stažení / Direct Download Links\n\n### 1. MiniMax H3 — Video & Audio & Image VAE (`models/vae/`)\n* **Video VAE (`minimax_h3_video_vae_fp16.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors)\n* **Audio VAE (`minimax_h3_audio_vae_fp32.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors)\n* **Image VAE (`minimax_h3_image_vae_fp16.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/vae/minimax_h3_image_vae_fp16.safetensors)\n\n### 2. Text Enkodéry / Text Encoders (`models/text_encoders/`)\n* **MiniMax H3 (`qwen3vl_32b_minimax_h3_int8_convrot.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors)\n* **Krea 2 (`qwen3vl_4b_fp8_scaled.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/text_encoders/qwen3vl_4b_fp8_scaled.safetensors)\n* **MOSS Image (`Qwen3.5 9B`):** [Otevřít repozitář / Open Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-Image)\n\n### 3. Image Studio VAE — Krea 2 & MOSS (`models/vae/`)\n* **Krea 2 VAE (`qwenImageVAE.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/vae/qwen_image_vae.safetensors)\n* **MOSS / FLUX.2 VAE (`flux2-vae_small.safetensors`):** [Otevřít repozitář / Open Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-Image)\n\n### 4. Živý náhled videa / Live Video Preview (`models/vae_approx/`)\n* **TAEH3 (`taeh3.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/madebyollin/taeh3/resolve/main/taeh3.safetensors)\n\n### 5. Upscalery & RIFE (`models/upscale_models/`, `models/rife/`)\n* **2xLiveActionV1 SPAN:** [Stáhnout / Download (OpenModelDB)](https://openmodeldb.info/models/2x-LiveActionV1-SPAN)\n* **4x-UltraSharp:** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Kim2091/UltraSharp/resolve/main/4x-UltraSharp.pth)\n* **4x-UltraMix Balanced:** [Stáhnout / Download (OpenModelDB)](https://openmodeldb.info/models/4x-UltraMix-Balanced)\n* **RIFE 4.9 (`rife49.pth`):** [Stáhnout / Download (GitHub)](https://github.com/styler00dollar/VSGAN-tensorrt-docker/releases/download/models/rife49.pth)\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 📁 STRUKTURA SLOŽEK & POMOCNÉ SOUBORY KE STAŽENÍ (CZ)\n# 📁 FOLDER STRUCTURE & AUXILIARY DOWNLOADS (EN)\n\n> **Poznámka / Note:** Níže jsou všechny pomocné soubory (VAE, Text Enkodéry, TAEH3 pro živý náhled, Upscalery, RIFE, SAM) **mimo hlavních difuzních modelů** (`diffusion_models`). Kliknutím na odkaz soubor rovnou stáhneš.\n\n---\n\n## 🗂️ Kam soubory uložit / Where to place files\n\n```text\nStability Matrix:  Data/Models/                  (nebo / or  ComfyUI/models/)\n├── diffusion_models/                            ← Hlavní video & image modely (MiniMax H3, Krea 2, MOSS)\n├── text_encoders/                               ← Textové enkodéry (CLIP / Qwen)\n│   ├── qwen3vl_32b_minimax_h3_int8_convrot.safetensors   (MiniMax H3 Video & Image)\n│   ├── qwen3vl_4b_fp8_scaled.safetensors                 (Krea 2 Image)\n│   └── qwen3.5_9b_w4a8_gptq.safetensors                  (MOSS Image)\n├── vae/                                         ← Video, Audio & Image VAE\n│   ├── minimax_h3_video_vae_fp16.safetensors             (MiniMax H3 Video VAE)\n│   ├── minimax_h3_audio_vae_fp32.safetensors             (MiniMax H3 Audio VAE)\n│   ├── minimax_h3_image_vae_fp16.safetensors             (MiniMax H3 Image VAE)\n│   ├── qwenImageVAE.safetensors                          (Krea 2 Image VAE)\n│   └── flux2-vae_small.safetensors                       (MOSS / FLUX.2 Image VAE)\n├── vae_approx/                                  ← Rychlý náhled během generování (Live Video Preview)\n│   └── taeh3.safetensors                                 (Tiny AutoEncoder pro MiniMax H3)\n├── latent_upscale_models/                       ← Latentní 3D upscaler (volitelné)\n│   └── minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n├── upscale_models/                              ← AI Upscalery (Image Studio + Cinema Upscale)\n│   ├── 2xLiveActionV1_SPAN_490000.pth\n│   ├── 4xUltrasharp_4xUltrasharpV10.pt\n│   └── 4x-UltraMix_Balanced.pth\n├── rife/                                        ← Plynulost 48/60 FPS (Cinema Upscale Studio)\n│   └── rife49.pth\n└── sams/                                        ← Segmentace objektů (Quality Studio — volitelné)\n    └── sam3.1_multiplex_fp16.safetensors\n```\n\n---\n\n## ⬇️ Přímé odkazy ke stažení / Direct Download Links\n\n### 1. MiniMax H3 — Video & Audio & Image VAE (`models/vae/`)\n* **Video VAE (`minimax_h3_video_vae_fp16.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors)\n* **Audio VAE (`minimax_h3_audio_vae_fp32.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors)\n* **Image VAE (`minimax_h3_image_vae_fp16.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/vae/minimax_h3_image_vae_fp16.safetensors)\n\n### 2. Text Enkodéry / Text Encoders (`models/text_encoders/`)\n* **MiniMax H3 (`qwen3vl_32b_minimax_h3_int8_convrot.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/MiniMax_H3_repackaged/resolve/main/split_files/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors)\n* **Krea 2 (`qwen3vl_4b_fp8_scaled.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/text_encoders/qwen3vl_4b_fp8_scaled.safetensors)\n* **MOSS Image (`Qwen3.5 9B`):** [Otevřít repozitář / Open Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-Image)\n\n### 3. Image Studio VAE — Krea 2 & MOSS (`models/vae/`)\n* **Krea 2 VAE (`qwenImageVAE.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/vae/qwen_image_vae.safetensors)\n* **MOSS / FLUX.2 VAE (`flux2-vae_small.safetensors`):** [Otevřít repozitář / Open Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-Image)\n\n### 4. Živý náhled videa / Live Video Preview (`models/vae_approx/`)\n* **TAEH3 (`taeh3.safetensors`):** [Stáhnout / Download (Hugging Face)](https://huggingface.co/madebyollin/taeh3/resolve/main/taeh3.safetensors)\n\n### 5. Upscalery & RIFE (`models/upscale_models/`, `models/rife/`)\n* **2xLiveActionV1 SPAN:** [Stáhnout / Download (OpenModelDB)](https://openmodeldb.info/models/2x-LiveActionV1-SPAN)\n* **4x-UltraSharp:** [Stáhnout / Download (Hugging Face)](https://huggingface.co/Kim2091/UltraSharp/resolve/main/4x-UltraSharp.pth)\n* **4x-UltraMix Balanced:** [Stáhnout / Download (OpenModelDB)](https://openmodeldb.info/models/4x-UltraMix-Balanced)\n* **RIFE 4.9 (`rife49.pth`):** [Stáhnout / Download (GitHub)](https://github.com/styler00dollar/VSGAN-tensorrt-docker/releases/download/models/rife49.pth)\n"
+      },
+      "color": "#1e3a5f",
+      "bgcolor": "#0f1c2e"
+    },
+    {
+      "id": 9675,
+      "type": "MarkdownNote",
+      "pos": [
+        2600,
+        -1380
+      ],
+      "size": [
+        2530,
+        1280
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 9,
+      "mode": 0,
+      "properties": {},
+      "inputs": [],
+      "outputs": [],
+      "title": "🎬 BART CINEMA STUDIO — PŘEHLED & LAB / OVERVIEW & LAB (CZ / EN)",
+      "widgets_values": [
+        "# 🎬 BART CINEMA STUDIO — PŘEHLED & VÝVOJOVÁ LABORATOŘ (CZ)\n\n**BART Cinema Studio** je kompletní produkční prostředí pro tvorbu navazujících AI filmů (až 30 klipů v jednom projektu) postavené na architektuře **MiniMax H3** s vlastním více-motorovým **Image Studiem** a sadou laboratorních modulů pro stabilitu obrazu, anatomie a barev.\n\n### 🧩 Jak studio funguje (zleva doprava)\n1. **BART Image Studio (3 motory v jednom):** Generování výchozí fotografie (`Picture 1`) přes **KREA**, **MiniMax H3 Image** (včetně multi-referencí) nebo **MOSS Image** — s podporou Hires.fix, Upscaleru, 10 LoRA slotů a živého náhledu.\n2. **H3 Reference Studio:** Správa až 3 dodatečných referenčních fotek (`Picture 2–4`), 3 referenčních videí a 3 audio stop.\n3. **Czech Prompt Studio:** Psaní scénářů až pro 30 klipů v češtině s automatickým překladem CZ → EN, definicí postav a řízením přechodů (`VIDEO_REF` návaznost vs. filmový střih).\n4. **H3 Director Console + Live Video Preview:** Hlavní výrobní motor. Řídí schvalování klipů, přepínání modelů pro každý klip zvlášť (`REFERENCE · REF2VA`, `PŘESNÝ START · FL2VA`, `LOCK KOMPOZICE`) a ukazuje živý video náhled během samplingu přes `taeh3`.\n5. **Cinema Control Studio:** Centrální řídicí pult s živým stavem všech modulů (`ZAPNUTO` / `PROBÍHÁ` / `HOTOVO`), systémovým monitorem (GPU/VRAM/RAM/CPU) a ukazatelem průběhu.\n6. **Quality Studio, Cinema Upscale Studio, Video Join & Character Memory:** Post-produkce, 2x/4x AI upscale, RIFE interpolace FPS, HDR výstup, bezšvové spojování finálního filmu a paměť obličejů postav.\n\n### 🧪 Co je nového z naší vývojové laboratoře (BART Lab)\n* **⚡ BART Engine Unified + H3 Math Accelerator (`BART Optimalizace`):** Vlastní paměťová optimalizace pro 16GB GPU (`VRAM Guard`, `FastVAE` čistění paměti po posledním kroku, podpora `ForecastCache`).\n* **👁️ BART Anatomie (`Temporal R64`):** Od 3. kroku samplingu automaticky detekuje obličeje a ruce z živého náhledu a chrání jejich anatomii v latentním prostoru.\n* **⚓ BART Kotva reality + OKLab Seam Ramp:** Zamyká expozici, kontrast a barvy klipů 2–30 proti Klipu 1 a `MASTER_PHOTO` v prostoru OKLab. Nová **OKLab Seam Ramp** navíc srovnává přesný jas na přechodu mezi klipy (první 14 snímků), takže mezi klipy neproblikne světlo.\n* **◈ BART Návaznost (`Adaptive Latent Continuity`):** Prolíná latentní šev prvních 5 snímků nového klipu s koncem předchozího klipu před VAE dekódováním.\n* **🗺️ BART Minimapa & 🛡️ Render Guard:** Vlastní přesouvatelná minimapa s zoomováním kolečkem, dvojklikem na kostku a vlastními barvami (`⚙`) + vykreslovací ochrana proti sekání a problikávání v ComfyUI Nodes 2.0.\n\n---\n\n# 🎬 BART CINEMA STUDIO — OVERVIEW & DEVELOPMENT LAB (EN)\n\n**BART Cinema Studio** is an all-in-one production suite for multi-clip AI filmmaking (up to 30 continuous clips per project) built around **MiniMax H3**, featuring a multi-engine **Image Studio** and custom R&D modules for temporal, anatomical, and color stability.\n\n### 🧩 How the Studio Works (Left to Right)\n1. **BART Image Studio (3-in-1 Engine):** Generate your starting frame (`Picture 1`) using **KREA**, **MiniMax H3 Image** (with multi-reference support), or **MOSS Image** — complete with Hires.fix, Upscaler, 10 LoRA slots, and live preview.\n2. **H3 Reference Studio:** Manage up to 3 extra reference photos (`Picture 2–4`), 3 reference videos, and 3 audio tracks.\n3. **Prompt Studio:** Write scripts for up to 30 clips with built-in CZ → EN translation, character definitions, and transition control (`VIDEO_REF` continuity vs. hard film cut).\n4. **H3 Director Console + Live Video Preview:** The core production hub. Handles clip approval, per-clip model & mode switching (`REFERENCE · REF2VA`, `EXACT START · FL2VA`, `LOCK`), and real-time video preview during sampling via `taeh3`.\n5. **Cinema Control Studio:** Central dashboard with live WebSocket module states (`ON` / `RUNNING` / `DONE`), live hardware monitor (GPU/VRAM/RAM/CPU), and progress tracking.\n6. **Quality Studio, Cinema Upscale Studio, Video Join & Character Memory:** Post-processing, AI upscaling, RIFE frame interpolation, HDR mastering, final movie assembly, and persistent CPU character face memory.\n\n### 🧪 New from Our Development Lab (BART Lab)\n* **⚡ BART Engine Unified + H3 Math Accelerator (`BART Optimization`):** Custom 16GB-friendly VRAM management (`VRAM Guard`, automatic pre-VAE cleanup for `FastVAE`, and `ForecastCache` integration).\n* **👁️ BART Anatomy (`Temporal R64`):** Detects faces and hands from live preview frames starting at step 3 and protects anatomical fidelity in latent space.\n* **⚓ BART Reality Anchor + OKLab Seam Ramp:** Anchors exposure, contrast, and saturation of clips 2–30 to Clip 1 + `MASTER_PHOTO` in OKLab space. The new **OKLab Seam Ramp** eliminates brightness flashes at clip boundaries over a smooth 14-frame cosine ramp.\n* **◈ BART Continuity (`Adaptive Latent Continuity`):** Seamlessly blends the opening latent frames of each new clip with the previous clip's tail right before VAE decode.\n* **🗺️ BART Minimap & 🛡️ Render Guard:** Custom draggable minimap with wheel-to-node zoom, double-click framing, and custom node colors (`⚙`), paired with a Shadow DOM viewport culling & zoom proxy guard for smooth navigation in ComfyUI Nodes 2.0.\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 🎬 BART CINEMA STUDIO — PŘEHLED & VÝVOJOVÁ LABORATOŘ (CZ)\n\n**BART Cinema Studio** je kompletní produkční prostředí pro tvorbu navazujících AI filmů (až 30 klipů v jednom projektu) postavené na architektuře **MiniMax H3** s vlastním více-motorovým **Image Studiem** a sadou laboratorních modulů pro stabilitu obrazu, anatomie a barev.\n\n### 🧩 Jak studio funguje (zleva doprava)\n1. **BART Image Studio (3 motory v jednom):** Generování výchozí fotografie (`Picture 1`) přes **KREA**, **MiniMax H3 Image** (včetně multi-referencí) nebo **MOSS Image** — s podporou Hires.fix, Upscaleru, 10 LoRA slotů a živého náhledu.\n2. **H3 Reference Studio:** Správa až 3 dodatečných referenčních fotek (`Picture 2–4`), 3 referenčních videí a 3 audio stop.\n3. **Czech Prompt Studio:** Psaní scénářů až pro 30 klipů v češtině s automatickým překladem CZ → EN, definicí postav a řízením přechodů (`VIDEO_REF` návaznost vs. filmový střih).\n4. **H3 Director Console + Live Video Preview:** Hlavní výrobní motor. Řídí schvalování klipů, přepínání modelů pro každý klip zvlášť (`REFERENCE · REF2VA`, `PŘESNÝ START · FL2VA`, `LOCK KOMPOZICE`) a ukazuje živý video náhled během samplingu přes `taeh3`.\n5. **Cinema Control Studio:** Centrální řídicí pult s živým stavem všech modulů (`ZAPNUTO` / `PROBÍHÁ` / `HOTOVO`), systémovým monitorem (GPU/VRAM/RAM/CPU) a ukazatelem průběhu.\n6. **Quality Studio, Cinema Upscale Studio, Video Join & Character Memory:** Post-produkce, 2x/4x AI upscale, RIFE interpolace FPS, HDR výstup, bezšvové spojování finálního filmu a paměť obličejů postav.\n\n### 🧪 Co je nového z naší vývojové laboratoře (BART Lab)\n* **⚡ BART Engine Unified + H3 Math Accelerator (`BART Optimalizace`):** Vlastní paměťová optimalizace pro 16GB GPU (`VRAM Guard`, `FastVAE` čistění paměti po posledním kroku, podpora `ForecastCache`).\n* **👁️ BART Anatomie (`Temporal R64`):** Od 3. kroku samplingu automaticky detekuje obličeje a ruce z živého náhledu a chrání jejich anatomii v latentním prostoru.\n* **⚓ BART Kotva reality + OKLab Seam Ramp:** Zamyká expozici, kontrast a barvy klipů 2–30 proti Klipu 1 a `MASTER_PHOTO` v prostoru OKLab. Nová **OKLab Seam Ramp** navíc srovnává přesný jas na přechodu mezi klipy (první 14 snímků), takže mezi klipy neproblikne světlo.\n* **◈ BART Návaznost (`Adaptive Latent Continuity`):** Prolíná latentní šev prvních 5 snímků nového klipu s koncem předchozího klipu před VAE dekódováním.\n* **🗺️ BART Minimapa & 🛡️ Render Guard:** Vlastní přesouvatelná minimapa s zoomováním kolečkem, dvojklikem na kostku a vlastními barvami (`⚙`) + vykreslovací ochrana proti sekání a problikávání v ComfyUI Nodes 2.0.\n\n---\n\n# 🎬 BART CINEMA STUDIO — OVERVIEW & DEVELOPMENT LAB (EN)\n\n**BART Cinema Studio** is an all-in-one production suite for multi-clip AI filmmaking (up to 30 continuous clips per project) built around **MiniMax H3**, featuring a multi-engine **Image Studio** and custom R&D modules for temporal, anatomical, and color stability.\n\n### 🧩 How the Studio Works (Left to Right)\n1. **BART Image Studio (3-in-1 Engine):** Generate your starting frame (`Picture 1`) using **KREA**, **MiniMax H3 Image** (with multi-reference support), or **MOSS Image** — complete with Hires.fix, Upscaler, 10 LoRA slots, and live preview.\n2. **H3 Reference Studio:** Manage up to 3 extra reference photos (`Picture 2–4`), 3 reference videos, and 3 audio tracks.\n3. **Prompt Studio:** Write scripts for up to 30 clips with built-in CZ → EN translation, character definitions, and transition control (`VIDEO_REF` continuity vs. hard film cut).\n4. **H3 Director Console + Live Video Preview:** The core production hub. Handles clip approval, per-clip model & mode switching (`REFERENCE · REF2VA`, `EXACT START · FL2VA`, `LOCK`), and real-time video preview during sampling via `taeh3`.\n5. **Cinema Control Studio:** Central dashboard with live WebSocket module states (`ON` / `RUNNING` / `DONE`), live hardware monitor (GPU/VRAM/RAM/CPU), and progress tracking.\n6. **Quality Studio, Cinema Upscale Studio, Video Join & Character Memory:** Post-processing, AI upscaling, RIFE frame interpolation, HDR mastering, final movie assembly, and persistent CPU character face memory.\n\n### 🧪 New from Our Development Lab (BART Lab)\n* **⚡ BART Engine Unified + H3 Math Accelerator (`BART Optimization`):** Custom 16GB-friendly VRAM management (`VRAM Guard`, automatic pre-VAE cleanup for `FastVAE`, and `ForecastCache` integration).\n* **👁️ BART Anatomy (`Temporal R64`):** Detects faces and hands from live preview frames starting at step 3 and protects anatomical fidelity in latent space.\n* **⚓ BART Reality Anchor + OKLab Seam Ramp:** Anchors exposure, contrast, and saturation of clips 2–30 to Clip 1 + `MASTER_PHOTO` in OKLab space. The new **OKLab Seam Ramp** eliminates brightness flashes at clip boundaries over a smooth 14-frame cosine ramp.\n* **◈ BART Continuity (`Adaptive Latent Continuity`):** Seamlessly blends the opening latent frames of each new clip with the previous clip's tail right before VAE decode.\n* **🗺️ BART Minimap & 🛡️ Render Guard:** Custom draggable minimap with wheel-to-node zoom, double-click framing, and custom node colors (`⚙`), paired with a Shadow DOM viewport culling & zoom proxy guard for smooth navigation in ComfyUI Nodes 2.0.\n"
+      },
+      "color": "#1b4332",
+      "bgcolor": "#0d1f18"
+    }
+  ],
+  "links": [
+    [
+      10401,
+      9624,
+      0,
+      9661,
+      18,
+      "STRING"
+    ],
+    [
+      10402,
+      9632,
+      0,
+      9661,
+      19,
+      "IMAGE"
+    ],
+    [
+      10403,
+      9630,
+      0,
+      9661,
+      20,
+      "IMAGE"
+    ],
+    [
+      10404,
+      9630,
+      1,
+      9661,
+      21,
+      "IMAGE"
+    ],
+    [
+      10405,
+      9630,
+      2,
+      9661,
+      22,
+      "IMAGE"
+    ],
+    [
+      10406,
+      9630,
+      3,
+      9661,
+      23,
+      "IMAGE"
+    ],
+    [
+      10407,
+      9630,
+      4,
+      9661,
+      24,
+      "IMAGE"
+    ],
+    [
+      10408,
+      9630,
+      5,
+      9661,
+      25,
+      "IMAGE"
+    ],
+    [
+      10409,
+      9630,
+      6,
+      9661,
+      26,
+      "AUDIO"
+    ],
+    [
+      10410,
+      9630,
+      7,
+      9661,
+      27,
+      "AUDIO"
+    ],
+    [
+      10411,
+      9630,
+      8,
+      9661,
+      28,
+      "AUDIO"
+    ],
+    [
+      10412,
+      9630,
+      9,
+      9661,
+      29,
+      "AUDIO"
+    ],
+    [
+      10413,
+      9630,
+      10,
+      9661,
+      30,
+      "AUDIO"
+    ],
+    [
+      10414,
+      9630,
+      11,
+      9661,
+      31,
+      "AUDIO"
+    ],
+    [
+      10419,
+      9664,
+      0,
+      9661,
+      32,
+      "STRING"
+    ],
+    [
+      10420,
+      9665,
+      0,
+      9661,
+      33,
+      "STRING"
+    ],
+    [
+      10417,
+      9661,
+      0,
+      9633,
+      2,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.10094921443640185,
+      "offset": [
+        2980.24468689625,
+        2788.7041128256938
+      ]
+    },
+    "frontendVersion": "1.62.3",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "bart_character_memory_build": "CM_INPUT_QUALITY_FIX_2026_12_08",
+    "bart_build": "V14_RC22_L05_REAL_TRAJECTORY"
+  },
+  "extensions": {
+    "seed_widgets": {
+      "9661": 12
+    }
+  },
+  "version": 0.4,
+  "seed_widgets": {
+    "9661": 12
+  }
+}

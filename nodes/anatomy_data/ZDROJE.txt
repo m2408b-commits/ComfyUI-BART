@@ -1,0 +1,26 @@
+Lokální modely pro zkušební volbu Obličej a ruce
+Původní soubory ONNX uvedených projektů jsou přibalené beze změn.
+Licence Apache License 2.0 jsou v této složce. Převodní nástroje ani ukázková média nejsou součástí tohoto doplňku.
+MediaPipe  https://github.com/google-ai-edge/mediapipe
+Face Mesh ONNX  https://github.com/yakhyo/mediapipe-face-mesh-onnx
+OpenCV Zoo  https://github.com/opencv/opencv_zoo
+
+face_mesh_Nx3x192x192.onnx
+MediaPipe Face Mesh, Google. Převod do ONNX od yakhyo.
+https://github.com/yakhyo/mediapipe-face-mesh-onnx/releases/download/weights/face_mesh_Nx3x192x192.onnx
+SHA-256  3ca77cf59c18e4da0eccb46695bf604683fa564253e3385892981a5c274fb10f
+face_mesh.LICENSE
+
+palm_detection_mediapipe_2023feb.onnx
+MediaPipe Palm Detection, Google. Distribuce ONNX z OpenCV Zoo.
+https://huggingface.co/opencv/palm_detection_mediapipe/resolve/main/palm_detection_mediapipe_2023feb.onnx
+SHA-256  78ff51c38496b7fc8b8ebdb6cc8c1abb02fa6c38427c6848254cdaba57fcce7c
+palm_detection_mediapipe.LICENSE
+
+handpose_estimation_mediapipe_2023feb.onnx
+MediaPipe Hand Pose, Google. Distribuce ONNX z OpenCV Zoo.
+https://huggingface.co/opencv/handpose_estimation_mediapipe/resolve/main/handpose_estimation_mediapipe_2023feb.onnx
+SHA-256  db0898ae717b76b075d9bf563af315b29562e11f8df5027a1ef07b02bef6d81c
+handpose_estimation_mediapipe.LICENSE
+
+Detektor obličeje YuNet je již součástí původního balíčku v native_cinema/data. Jeho dokumentace zůstala u něj.

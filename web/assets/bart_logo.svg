@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" width="220" height="72">
+  <defs>
+    <linearGradient id="bartGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="216" height="68" rx="12" fill="#0f1117" stroke="url(#bartGrad)" stroke-width="2.5"/>
+  <g transform="translate(34, 16) skewX(-12)">
+    <!-- B -->
+    <path d="M 4 0 H 24 C 31 0 35 3.5 35 9.5 C 35 13.8 32.5 17 28.5 18.5 C 33.5 19.8 36.5 23.5 36.5 28.8 C 36.5 35.5 31.8 40 24.5 40 H 4 Z M 13 7.5 V 15.8 H 22.5 C 25.2 15.8 26.8 14.3 26.8 11.6 C 26.8 9 25.2 7.5 22.5 7.5 Z M 13 22.8 V 32.5 H 23.2 C 26.2 32.5 28 30.8 28 27.6 C 28 24.5 26.2 22.8 23.2 22.8 Z" fill="url(#bartGrad)"/>
+    <!-- A -->
+    <path d="M 55 0 H 65 L 80 40 H 70.5 L 67.4 31 H 52.6 L 49.5 40 H 40 Z M 64.8 23.5 L 60 9.5 L 55.2 23.5 Z" fill="url(#bartGrad)"/>
+    <!-- R -->
+    <path d="M 86 0 H 107 C 114.5 0 119 4.2 119 11.5 C 119 17 116 21 110.8 22.6 L 120 40 H 110 L 101.8 23.8 H 95 V 40 H 86 Z M 95 7.8 V 16.5 H 105.5 C 108.5 16.5 110.2 14.8 110.2 12.1 C 110.2 9.4 108.5 7.8 105.5 7.8 Z" fill="url(#bartGrad)"/>
+    <!-- T -->
+    <path d="M 124 0 H 158 V 8 H 145.5 V 40 H 136.5 V 8 H 124 Z" fill="url(#bartGrad)"/>
+  </g>
+</svg>
