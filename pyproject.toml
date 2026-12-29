@@ -11,4 +11,4 @@ Repository = "https://github.com/m2408b-commits/ComfyUI-BART"
 [tool.comfy]
 PublisherId = "bartcinema"
 DisplayName = "ComfyUI-BART"
-Icon = "https://raw.githubusercontent.com/m2408b-commits/ComfyUI-BART/main/assets/bart_logo.svg"
+Icon = "https://raw.githubusercontent.com/m2408b-commits/ComfyUI-BART/bart/assets/bart_logo.svg"
